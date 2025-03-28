@@ -1,0 +1,15 @@
+# Ignore environment files
+.env
+config/credentials.json
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore logs
+logs/
+
+# Ignore virtual environment
+venv/
